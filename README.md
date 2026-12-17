@@ -15,11 +15,11 @@ Aqui, os alunos resolvem desafios matemáticos em um ambiente dinâmico que esti
 
 ## 👩‍💻 Sobre a Criadora e o Projeto (TCC)
 
-![Maria Gabriele](img_readme/criadora.png)
+![Maria Gabrielly](img_readme/criadora.png)
 
-Olá! Eu sou **Maria Gabriele**, desenvolvedora deste projeto e apaixonada por tecnologia aplicada à educação. 
+Olá! Eu sou **Maria Gabrielly**, desenvolvedora deste projeto e apaixonada por tecnologia aplicada à educação. 
 
-Este jogo nasceu como o meu **Trabalho de Conclusão de Curso (TCC)** em **Licenciatura em Matemática** pela **UEPB**, intitulado **GAMIFICAÇÃO NO ENSINO DE MATEMÁTICA: POTENCIALIDADES E DESAFIOS NA EDUCAÇÃO BÁSICA**, sob orientação da Prof.ª **Maria das Neves**.
+Este jogo nasceu como o meu **Trabalho de Conclusão de Curso (TCC)** em **Licenciatura em Matemática** pela **UEPB**, intitulado **GAMIFICAÇÃO NO ENSINO DE MATEMÁTICA NA EDUCAÇÃO BÁSICA: POTENCIALIDADES E DESAFIOS – UM ESTUDO DE CASO NO CIEP III DR. FIRMINO AYRES LEITE E OTTO DE SOUSA QUINHO, EM PATOS – PB**, sob orientação da Prof.ª **Maria das Neves**.
 
 A motivação do TCC foi investigar como elementos lúdicos e interativos podem reduzir bloqueios comuns em relação à matemática e apoiar o ensino no dia a dia escolar. Todo o projeto foi construído com foco em clareza pedagógica, usabilidade e acesso livre para escolas e estudantes.
 
