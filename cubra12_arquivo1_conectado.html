@@ -83,7 +83,7 @@ body.page-two #teacherPanel{display:none!important}
 
 <nav class="page-nav" aria-label="Navegação entre arquivos">
  <span>Preparação e professor</span>
- <a href="cubra12_arquivo2.html">Ir para a partida →</a>
+ <a href="cubra12_arquivo2_conectado.html">Ir para a partida →</a>
 </nav>
 
 <section class="card" id="setup">
@@ -244,24 +244,65 @@ body.page-two #teacherPanel{display:none!important}
  ['Equações com frações','x/3 + 2 = 6  (x = ?)',12,'intermediario'],['Equações com frações','(x − 2)/2 = 3  (x = ?)',8,'intermediario'],['Equações com frações','x/4 + 1 = 3  (x = ?)',8,'avancado'],['Equações com frações','(x + 1)/3 = 2  (x = ?)',5,'avancado'],
  ['Equações com mais de uma operação','2(x + 1) − 4 = 10  (x = ?)',6,'avancado'],['Equações com mais de uma operação','3(x − 2) + 1 = 10  (x = ?)',5,'avancado'],['Equações com mais de uma operação','2x + 3 − 5 = 10  (x = ?)',6,'intermediario'],['Equações com mais de uma operação','4(x − 1) = 32  (x = ?)',9,'avancado']
  ].map((q,i)=>({id:'base-'+i,topic:q[0],text:q[1],answer:q[2],difficulty:q[3]}));
+
  const generated=[];
- // 12 questões inéditas por resultado: operações, expressões, frações e equações.
+ // Banco ampliado: cinco estruturas por resultado e por conteúdo.
+ // Todas as expressões abaixo têm resultado inteiro entre 1 e 12.
+ const levelCycle=['facil','intermediario','avancado','intermediario','avancado'];
  for(let n=1;n<=12;n++){
   const items=[
-   ['Adição',`${n} + 0`,n,'facil'],
-   ['Subtração',`${n+5} − 5`,n,'facil'],
-   ['Multiplicação',`${n} × 2 ÷ 2`,n,'intermediario'],
-   ['Divisão',`${n*3} ÷ 3`,n,'facil'],
-   ['Frações',`${n*2}/2 + 0`,n,'intermediario'],
-   ['Potenciação',`(${n})² ÷ ${n}`,n,'avancado'],
-   ['Radiciação',`√${n*n}`,n,'intermediario'],
-   ['Expressões numéricas',`(${n+4} × 2 − 8) ÷ 2`,n,'intermediario'],
-   ['Equações do 1º grau',`x + ${n} = ${2*n}  (x = ?)`,n,'intermediario'],
-   ['Equações com frações',`x/2 + ${n/2} = ${n}  (x = ?)`,n,'avancado'],
-   ['Equações com mais de uma operação',`3(x − ${n}) + ${3*n} = ${3*n}  (x = ?)`,n,'avancado'],
-   ['Expressões numéricas',`(${n} × 3) + ${n} − (${n} × 3)`,n,'avancado']
+   ['Adição',`${n/2} + ${n/2}`,0],
+   ['Adição',`${n+5} + (−5)`,1],
+   ['Adição',`${n*2} + (−${n})`,2],
+   ['Adição',`${n+9} + (−9)`,3],
+   ['Adição',`${n*3} + (−${n*2})`,4],
+
+   ['Subtração',`${n+5} − 5`,0],
+   ['Subtração',`${n+12} − 12`,1],
+   ['Subtração',`${n*3} − ${n*2}`,2],
+   ['Subtração',`${n+8} − 8`,3],
+   ['Subtração',`${n*4} − ${n*3}`,4],
+
+   ['Multiplicação',`${n} × 1`,0],
+   ['Multiplicação',`2 × ${n} ÷ 2`,1],
+   ['Multiplicação',`(−${n}) × (−1)`,2],
+   ['Multiplicação',`${n} × 3 ÷ 3`,3],
+   ['Multiplicação',`4 × ${n} ÷ 4`,4],
+
+   ['Divisão',`${n*2} ÷ 2`,0],
+   ['Divisão',`${n*3} ÷ 3`,1],
+   ['Divisão',`${n*4} ÷ 4`,2],
+   ['Divisão',`${n*5} ÷ 5`,3],
+   ['Divisão',`${n*6} ÷ 6`,4],
+
+   ['Frações',`${n*2}/2`,0],
+   ['Frações',`${n}/2 + ${n}/2`,1],
+   ['Frações',`${n*3}/3`,2],
+   ['Frações',`(${n*4})/4`,3],
+   ['Frações',`${n*6}/6 + 0`,4],
+
+   ['Potenciação',`${n}¹`,0],
+   ['Potenciação',`${n}² − ${n*(n-1)}`,1],
+   ['Potenciação',`(${n})² ÷ ${n}`,2],
+   ['Potenciação',`2³ + (${n} − 8)`,3],
+   ['Potenciação',`${n}³ ÷ ${n*n}`,4],
+
+   ['Radiciação',`√${n*n}`,0],
+   ['Radiciação',`√${4*n*n} ÷ 2`,1],
+   ['Radiciação',`√${9*n*n} ÷ 3`,2],
+   ['Radiciação',`√${n**4} ÷ ${n}`,3],
+   ['Radiciação',`2 × √${n*n} ÷ 2`,4],
+
+   ['Expressões numéricas',`(${n} + 6) − 6`,0],
+   ['Expressões numéricas',`${n} × 2 − ${n}`,1],
+   ['Expressões numéricas',`(${n} + ${n}) ÷ 2`,2],
+   ['Expressões numéricas',`${n} + 3 × 2 − 6`,3],
+   ['Expressões numéricas',`(${n} × 4 + ${n} × 2) ÷ 6`,4]
   ];
-  items.forEach((q,j)=>generated.push({id:`extra-${n}-${j}`,topic:q[0],text:q[1],answer:q[2],difficulty:q[3]}));
+  items.forEach((q,j)=>generated.push({
+   id:`diverse-v3-${n}-${j}`,
+   topic:q[0],text:q[1],answer:n,difficulty:levelCycle[q[2]]
+  }));
  }
  function read(k,fb){try{const v=JSON.parse(localStorage.getItem(k)||'null');return Array.isArray(v)?v:fb}catch(e){return fb}}
  let custom=read(STORAGE,[]),deleted=new Set(read(DELETED,[])),removed=[],editId=null,state=null,current=null,used=new Set(),owner=null,passed=false,continueTeam=false;
@@ -438,31 +479,56 @@ window.addEventListener('storage',e=>{
    sel.innerHTML='<option value="">Seleção automática</option>'+opts.map(q=>`<option value="${q.id}">[${levels[q.difficulty]||'Misto'} • resultado ${q.answer} • ${esc(q.topic)}] ${esc(q.text)}</option>`).join('');if(opts.some(q=>q.id===prior))sel.value=prior;
    $('manualDraw').disabled=!(state&&state.active&&!current&&sel.value);
   }
+
   function choose(manualId=null){
-   let c=pool.filter(q=>!used.has(q.id));if($('topicMode').value==='manual')c=c.filter(q=>q.topic===$('manualTopic').value);
+   let candidates=pool.filter(q=>!used.has(q.id));
+   if($('topicMode').value==='manual')candidates=candidates.filter(q=>q.topic===$('manualTopic').value);
    const miss=missing(state.team),final=state.remaining[0]===1&&state.remaining[1]===1;
-   // Dados são sorteados somente como brincadeira: não influenciam resposta,
-   // resultado, seleção da questão ou dificuldade.
    const die1=Math.floor(Math.random()*6)+1,die2=Math.floor(Math.random()*6)+1;
-   const coveredCount=state.covered[state.team].length;
-   const level=coveredCount<4?'facil':coveredCount<8?'intermediario':'avancado';
-   if(manualId){c=c.filter(q=>q.id===manualId)}else{
-    const globalDiff=$('difficulty').value;
-    c=c.filter(q=>globalDiff==='misto'||q.difficulty===globalDiff);
-    const byLevel=c.filter(q=>q.difficulty===level);
-    if(byLevel.length)c=byLevel;
-    if(final||miss.length===1){const target=miss.length===1?miss[0]:null;let advanced=c.filter(q=>q.difficulty==='avancado'&&(target===null||q.answer===target));c=advanced.length?advanced:c.filter(q=>target===null||q.answer===target)}
-    else{const preferred=c.filter(q=>miss.includes(q.answer));if(preferred.length)c=preferred}
+   const globalDiff=$('difficulty').value;
+   if(manualId){
+    candidates=candidates.filter(q=>q.id===manualId);
+   }else{
+    // A dificuldade escolhida é respeitada; no modo misto, os níveis também se alternam.
+    candidates=candidates.filter(q=>globalDiff==='misto'||q.difficulty===globalDiff);
+    if(final&&globalDiff==='misto'){
+     const advanced=candidates.filter(q=>q.difficulty==='avancado');
+     if(advanced.length)candidates=advanced;
+    }
    }
-   c=c.filter(q=>miss.includes(q.answer)&&!state.covered[state.team].includes(q.answer));
-   if(!c.length){alert('Não há desafios inéditos para os números disponíveis com os filtros atuais. Ajuste os conteúdos ou o nível.');return null}
-   return {question:manualId?c[0]:c[Math.floor(Math.random()*c.length)],die1,die2,level};
+   candidates=candidates.filter(q=>miss.includes(q.answer)&&!state.covered[state.team].includes(q.answer));
+   if(!candidates.length){
+    alert('Não há desafios inéditos para os números disponíveis com os filtros atuais. Ajuste os conteúdos ou o nível.');
+    return null;
+   }
+   let selectedPool=candidates;
+   if(!manualId){
+    const history=(state.challengeHistory||[]).slice(-6);
+    // Prioriza conteúdos menos recentes, evitando repetir o mesmo assunto em sequência.
+    const topicCounts=new Map();
+    candidates.forEach(q=>topicCounts.set(q.topic,history.filter(h=>h.topic===q.topic).length));
+    const minTopic=Math.min(...topicCounts.values());
+    const topics=[...topicCounts].filter(([,count])=>count===minTopic).map(([topic])=>topic);
+    selectedPool=candidates.filter(q=>topics.includes(q.topic));
+
+    // No modo misto, distribui os níveis menos utilizados recentemente.
+    if(globalDiff==='misto'){
+     const levelCounts=new Map();
+     selectedPool.forEach(q=>levelCounts.set(q.difficulty,history.filter(h=>h.difficulty===q.difficulty).length));
+     const minLevel=Math.min(...levelCounts.values());
+     const levelsToUse=[...levelCounts].filter(([,count])=>count===minLevel).map(([level])=>level);
+     const balanced=selectedPool.filter(q=>levelsToUse.includes(q.difficulty));
+     if(balanced.length)selectedPool=balanced;
+    }
+   }
+   const question=selectedPool[Math.floor(Math.random()*selectedPool.length)];
+   return {question,die1,die2,level:question.difficulty};
   }
  function startTimer(){stopResolution();left=Math.max(0,Number($('seconds').value)||0);if(!left){$('timer').textContent='Sem limite de tempo.';return}$('timer').textContent='Tempo de resolução: '+left+' s';resolutionTimer=setInterval(()=>{left--;$('timer').textContent='Tempo de resolução: '+left+' s';if(left<=0){stopResolution();if($('autoTimeout').checked)wrong('Tempo esgotado!');else $('timer').textContent='Tempo encerrado. Professor, avalie a resposta.'}},1000)}
   function presentQuestion(manualId=null){
    if(!state?.active||current)return;stopChoice();const picked=choose(manualId);if(!picked)return;const q=picked.question;current=q;used.add(q.id);state.round++;owner=state.team;passed=false;
    state.challengeHistory=state.challengeHistory||[];
-   state.challengeHistory.push({id:q.id,round:state.round,team:state.team,topic:q.topic,text:q.text,answer:q.answer,status:'em andamento',time:new Date().toISOString()});
+   state.challengeHistory.push({id:q.id,round:state.round,team:state.team,topic:q.topic,text:q.text,answer:q.answer,difficulty:q.difficulty,status:'em andamento',time:new Date().toISOString()});
    const f=['⚀','⚁','⚂','⚃','⚄','⚅'];$('die1').textContent=f[picked.die1-1];$('die2').textContent=f[picked.die2-1];
    $('topic').textContent=q.topic.toUpperCase();$('question').textContent=q.text;$('feedback').className='feedback';$('feedback').textContent='Resolva e informe apenas o resultado numérico.';$('answer').value='';$('answer').disabled=false;$('check').disabled=false;$('draw').disabled=true;$('manualDraw').disabled=true;$('skipChallenge').disabled=passed;$('next').disabled=true;$('questionHint').textContent='Resolva o desafio e informe o resultado.';$('answer').focus();$('timer').textContent='Tempo de resolução conforme configuração do professor.';startTimer();renderTeacher();saveSession();
   }
