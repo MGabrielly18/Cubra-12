@@ -35,7 +35,7 @@ Assim nasceu o **Cubra 12 Digital**, como parte do trabalho intitulado **GAMIFIC
 
 E uma das partes mais especiais dessa trajetória foi poder contar novamente com a participação daquele mesmo professor que marcou minha experiência escolar. Em uma outra escola, tive a oportunidade de aplicar o jogo em uma de suas turmas, agora em sua versão digital. Durante essa experiência, ele também contribuiu diretamente para o aperfeiçoamento do projeto, compartilhando sugestões, orientações e diversas dicas que ajudaram a identificar necessidades de melhoria e a pensar em novos recursos para o jogo.
 
-Dessa forma, o Cubra 12 representa não apenas o desenvolvimento de uma ferramenta digital, mas também o encontro entre uma experiência significativa da minha vida escolar, minha formação acadêmica e a vontade de proporcionar a outros estudantes uma vivência com a matemática que também possa despertar interesse, motivação e boas lembranças.
+Dessa forma, o **Cubra 12** representa não apenas o desenvolvimento de uma ferramenta digital, mas também o encontro entre uma experiência significativa da minha vida escolar, minha formação acadêmica e a vontade de proporcionar a outros estudantes uma vivência com a matemática que também possa despertar interesse, motivação e boas lembranças.
 
 Afinal, uma experiência que um dia me motivou a aprender mais matemática acabou se transformando em uma oportunidade de criar algo que pudesse motivar outros estudantes também.
 
@@ -50,12 +50,14 @@ Contém os dois arquivos da primeira versão do jogo, utilizados na apresentaç�
 
 ## 📁 Atualizacoes
 Contém os dois arquivos da versão atualizada, desenvolvida após a aplicação em sala de aula, com aprimoramentos na organização, nos recursos e nas possibilidades de condução das partidas.
+
 Entre as melhorias incorporadas estão:
 *	Seleção de expressões com números naturais e inteiros.
 *	Aprimoramentos na organização e visualização do banco de questões, com possibilidade de expandir e recolher os conteúdos individualmente.
 *	Melhorias na condução dos desafios, incluindo a possibilidade de direcioná-los para uma equipe específica.
 *	Inclusão de um espaço para montagem e conferência de expressões matemáticas no desafio final.
 *	Ampliação dos recursos de acompanhamento e configuração da partida.
+
 **Recomendação:** para conhecer as melhorias e utilizar a versão mais recente, acesse a pasta Atualizacoes.
 
 As duas pastas possuem dois arquivos HTML interligados, que devem permanecer juntos para o funcionamento correto do jogo.
@@ -106,34 +108,44 @@ O **Cubra 12** foi pensado para ser um aliado do professor, não para substituir
 
 ⚙️ 1. **Preparação da partida**
 Ao executar o arquivo cubra12_arquivo1_conectado.html, será aberta a área destinada ao professor.
+
 Na seção **Preparar a partida**, é possível configurar:
+
 *	Quantidade de participantes em cada equipe.
 *	Tempo disponível para resolução dos desafios.
 *	Nível de dificuldade das questões.
 *	Conteúdos matemáticos que serão trabalhados.
 *	Forma de seleção dos conteúdos: sorteio entre os selecionados ou escolha a cada rodada.
 *	Tipo de expressões matemáticas, com números naturais ou inteiros, conforme a versão utilizada.
+
 Na versão atualizada, também estão disponíveis opções adicionais de configuração, como sons, animações e registro de histórico.
 
 👩‍🏫 **2. Área do professor — Banco de questões**
 O professor pode acessar o banco de questões para visualizar os desafios disponíveis e realizar diferentes ações:
+
 *	Cadastrar novas questões, informando o enunciado, a resposta correta, o conteúdo e o nível de dificuldade.
 *	Editar questões já cadastradas.
 *	Excluir questões do banco.
 *	Retirar questões apenas da partida atual.
 *	Restaurar questões que foram retiradas da partida.
 *	Consultar as expressões e respostas disponíveis, organizadas por conteúdo.
+
 As questões cadastradas ficam armazenadas no navegador utilizado, permitindo que o professor mantenha seu próprio banco de desafios.
 
 🔄 **3. Acompanhamento em tempo real**
 Durante a partida, o professor pode acompanhar o desempenho das equipes, visualizar os desafios apresentados, consultar as respostas e observar informações como participantes ativos, eliminações, acertos e vantagens.
+
 Os desafios já apresentados também podem ser acompanhados pelo histórico, conforme os recursos disponíveis na versão utilizada.
 
 🎯 **4. Realização da partida**
 Após configurar o jogo, o professor deverá clicar em **Iniciar partida.**
+
 A tela do segundo arquivo, cubra12_arquivo2_conectado.html, será utilizada para acompanhar a realização dos desafios, visualizar os tabuleiros, controlar o andamento das rodadas e consultar o placar.
+
 Nessa tela, também estão disponíveis recursos para pesquisar, ordenar, apresentar manualmente ou sortear desafios automaticamente, além de conferir as respostas dos participantes.
+
 Na versão atualizada, há ainda a possibilidade de direcionar o lançamento de um desafio para uma equipe específica e utilizar o recurso de montagem de expressões matemáticas no desafio final.
+
 **Observação:** recomenda-se realizar todas as configurações iniciais antes de começar a partida, para garantir que os parâmetros escolhidos sejam aplicados corretamente.
 
 💡 **5. Sugestões de utilização pedagógica**
