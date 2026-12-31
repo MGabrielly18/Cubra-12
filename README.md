@@ -43,12 +43,14 @@ Afinal, uma experiência que um dia me motivou a aprender mais matemática acabo
 
 ## 📂 Organização do Projeto e Versões Disponíveis
 
-O repositório está organizado em duas pastas principais, que reúnem diferentes etapas do desenvolvimento do Cubra 12.
+O repositório está organizado em duas pastas principais, que reúnem diferentes etapas do desenvolvimento do **Cubra 12**.
 
 ## 📁 Apresentacao
+
 Contém os dois arquivos da primeira versão do jogo, utilizados na apresentação inicial do projeto.
 
 ## 📁 Atualizacoes
+
 Contém os dois arquivos da versão atualizada, desenvolvida após a aplicação em sala de aula, com aprimoramentos na organização, nos recursos e nas possibilidades de condução das partidas.
 
 Entre as melhorias incorporadas estão:
@@ -69,12 +71,14 @@ As duas pastas possuem dois arquivos HTML interligados, que devem permanecer jun
 O Cubra 12 pode ser baixado e executado localmente no computador, sem necessidade de instalação de programas adicionais.
 
 **Passo 1: Baixar os arquivos**
+
 1.	Acesse o repositório do projeto no GitHub: **[Cubra 12](https://github.com/MGabrielly18/Cubra-12)**.
 2.	Clique no botão verde **Code** e, em seguida, em **Download ZIP**.
 3.	Extraia o arquivo .zip em um local de fácil acesso no computador, como a Área de Trabalho ou Documentos.
 4.	Abra a pasta do projeto e escolha a versão desejada: Apresentacao ou Atualizacoes.
 
 **Passo 2: Executar o jogo**
+
 1.	Entre na pasta da versão escolhida.
 2.	Localize o arquivo cubra12_arquivo1_conectado.html.
 3.	Dê um duplo clique para abri-lo no navegador.
@@ -107,6 +111,7 @@ O Cubra 12 pode ser baixado e executado localmente no computador, sem necessidad
 O **Cubra 12** foi pensado para ser um aliado do professor, não para substituir a mediação pedagógica, mas para enriquecer as aulas e proporcionar momentos de aprendizagem mais participativos.
 
 ⚙️ 1. **Preparação da partida**
+
 Ao executar o arquivo cubra12_arquivo1_conectado.html, será aberta a área destinada ao professor.
 
 Na seção **Preparar a partida**, é possível configurar:
@@ -121,6 +126,7 @@ Na seção **Preparar a partida**, é possível configurar:
 Na versão atualizada, também estão disponíveis opções adicionais de configuração, como sons, animações e registro de histórico.
 
 👩‍🏫 **2. Área do professor — Banco de questões**
+
 O professor pode acessar o banco de questões para visualizar os desafios disponíveis e realizar diferentes ações:
 
 *	Cadastrar novas questões, informando o enunciado, a resposta correta, o conteúdo e o nível de dificuldade.
@@ -133,11 +139,13 @@ O professor pode acessar o banco de questões para visualizar os desafios dispon
 As questões cadastradas ficam armazenadas no navegador utilizado, permitindo que o professor mantenha seu próprio banco de desafios.
 
 🔄 **3. Acompanhamento em tempo real**
+
 Durante a partida, o professor pode acompanhar o desempenho das equipes, visualizar os desafios apresentados, consultar as respostas e observar informações como participantes ativos, eliminações, acertos e vantagens.
 
 Os desafios já apresentados também podem ser acompanhados pelo histórico, conforme os recursos disponíveis na versão utilizada.
 
 🎯 **4. Realização da partida**
+
 Após configurar o jogo, o professor deverá clicar em **Iniciar partida.**
 
 A tela do segundo arquivo, cubra12_arquivo2_conectado.html, será utilizada para acompanhar a realização dos desafios, visualizar os tabuleiros, controlar o andamento das rodadas e consultar o placar.
@@ -149,6 +157,7 @@ Na versão atualizada, há ainda a possibilidade de direcionar o lançamento de 
 **Observação:** recomenda-se realizar todas as configurações iniciais antes de começar a partida, para garantir que os parâmetros escolhidos sejam aplicados corretamente.
 
 💡 **5. Sugestões de utilização pedagógica**
+
 1.	**Aquecimento ou fechamento de aula:** utilize rodadas rápidas no início da aula para ativar o raciocínio da turma ou no final para revisar os conteúdos trabalhados.
 2.	**Diagnóstico formativo:** observe quais operações e etapas geram mais dúvidas nos alunos, identificando conteúdos que precisam ser retomados.
 3.	**Projeção coletiva na lousa:** projete o jogo para toda a turma e incentive os alunos a discutir estratégias de resolução antes de responder.
