@@ -62,7 +62,7 @@ Entre as melhorias incorporadas estão:
 
 **Recomendação:** para conhecer as melhorias e utilizar a versão mais recente, acesse a pasta Atualizacoes.
 
-As duas pastas possuem dois arquivos HTML interligados, que devem permanecer juntos para o funcionamento correto do jogo.
+> **Importante:** As duas pastas possuem dois arquivos HTML interligados, que devem permanecer juntos para o funcionamento correto do jogo.
 
 ---
 
