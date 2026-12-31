@@ -173,4 +173,5 @@ Tem sugestões de melhorias, encontrou algum problema ou aplicou o jogo com sua 
 * **E-mail:** GabriellydSilva.002@gmail.com
 
 Este projeto foi desenvolvido com fins educacionais e acadêmicos. Sinta-se à vontade para compartilhar com outros educadores e contribuir para o aprimoramento da ferramenta!
+
 **Cubra 12 — Matemática, estratégia e aprendizagem em equipe!**
