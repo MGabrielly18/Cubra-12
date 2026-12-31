@@ -27,7 +27,7 @@ O projeto foi desenvolvido para auxiliar o professor na revisão e abordagem de 
 
 Olá! Eu sou **Maria Gabrielly**, desenvolvedora deste projeto e apaixonada por tecnologia aplicada à educação.
 
-O Cubra 12 tem uma história muito especial para mim, pois sua origem está relacionada a uma experiência que vivi ainda no Ensino Médio, quando tive a oportunidade de participar de um jogo matemático proposto pelo meu professor de matemática. Na época, a dinâmica acontecia de forma presencial, com regras próprias e uma competição entre equipes. Foi uma experiência muito marcante, que despertou ainda mais meu interesse pela matemática, me motivou a estudar e me proporcionou momentos de entusiasmo e superação. Cheguei, inclusive, a participar da final, que reunia as duplas vencedoras de cada turma.
+O **Cubra 12** tem uma história muito especial para mim, pois sua origem está relacionada a uma experiência que vivi ainda no Ensino Médio, quando tive a oportunidade de participar de um jogo matemático proposto pelo meu professor de matemática. Na época, a dinâmica acontecia de forma presencial, com regras próprias e uma competição entre equipes. Foi uma experiência muito marcante, que despertou ainda mais meu interesse pela matemática, me motivou a estudar e me proporcionou momentos de entusiasmo e superação. Cheguei, inclusive, a participar da final, que reunia as duplas vencedoras de cada turma.
 
 Anos depois, ao desenvolver meu **Trabalho de Conclusão de Curso (TCC)** em **Licenciatura em Matemática pela Universidade Estadual da Paraíba (UEPB)**, surgiu a vontade de resgatar aquela experiência e dar a ela uma nova forma: transformá-la em um jogo digital, com novas regras, funcionalidades e uma proposta construída a partir das minhas próprias ideias e perspectivas pedagógicas.
 
@@ -68,7 +68,7 @@ Entre as melhorias incorporadas estão:
 
 ## 💻 Como Baixar e Executar o Projeto
 
-O Cubra 12 pode ser baixado e executado localmente no computador, sem necessidade de instalação de programas adicionais.
+O **Cubra 12** pode ser baixado e executado localmente no computador, sem necessidade de instalação de programas adicionais.
 
 **Passo 1: Baixar os arquivos**
 
@@ -80,10 +80,10 @@ O Cubra 12 pode ser baixado e executado localmente no computador, sem necessidad
 **Passo 2: Executar o jogo**
 
 1.	Entre na pasta da versão escolhida.
-2.	Localize o arquivo cubra12_arquivo1_conectado.html.
+2.	Localize o arquivo **cubra12_arquivo1_conectado.html**.
 3.	Dê um duplo clique para abri-lo no navegador.
 4.	Na área de preparação, configure a partida conforme os objetivos da aula.
-5.	Clique em Iniciar partida para abrir o segundo arquivo, cubra12_arquivo2_conectado.html, destinado à realização e ao acompanhamento do jogo.
+5.	Clique em Iniciar partida para abrir o segundo arquivo, **cubra12_arquivo2_conectado.html**, destinado à realização e ao acompanhamento do jogo.
 
 > **Importante:** mantenha os dois arquivos HTML da mesma versão dentro da mesma pasta. Não altere seus nomes nem os separe, pois eles são interligados e dependem dessa organização para funcionar corretamente. Para uma melhor experiência, mantenha o navegador atualizado.
 
@@ -112,7 +112,7 @@ O **Cubra 12** foi pensado para ser um aliado do professor, não para substituir
 
 ⚙️ 1. **Preparação da partida**
 
-Ao executar o arquivo cubra12_arquivo1_conectado.html, será aberta a área destinada ao professor.
+Ao executar o arquivo **cubra12_arquivo1_conectado.html**, será aberta a área destinada ao professor.
 
 Na seção **Preparar a partida**, é possível configurar:
 
@@ -148,7 +148,7 @@ Os desafios já apresentados também podem ser acompanhados pelo histórico, con
 
 Após configurar o jogo, o professor deverá clicar em **Iniciar partida.**
 
-A tela do segundo arquivo, cubra12_arquivo2_conectado.html, será utilizada para acompanhar a realização dos desafios, visualizar os tabuleiros, controlar o andamento das rodadas e consultar o placar.
+A tela do segundo arquivo, **cubra12_arquivo2_conectado.html**, será utilizada para acompanhar a realização dos desafios, visualizar os tabuleiros, controlar o andamento das rodadas e consultar o placar.
 
 Nessa tela, também estão disponíveis recursos para pesquisar, ordenar, apresentar manualmente ou sortear desafios automaticamente, além de conferir as respostas dos participantes.
 
